@@ -1,0 +1,161 @@
+#mark1{
+    text-align: center;
+    color:rgb(19, 17, 4);
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: rgb(126, 162, 196);
+    font-family: Arial, Helvetica, sans-serif;
+}
+form{
+    border-style:unset;
+    border-radius: 20px;
+    background-color: rgb(98, 120, 139);
+    height: 700px;
+    width: 1100px;
+}
+table{
+    padding: 10px 300px;
+    
+}
+.mark2{
+    background-color: rgb(65, 101, 101);
+    height:25px;
+    width: 300px;
+    border-radius: 8px;
+    border-style:outset;
+}
+#mark3{
+    background: rgb(65, 101, 101);
+    color: rgb(153, 156, 43);;
+    height:25px;
+    width: 300px;
+    border-radius: 8px;
+    border-style:outset;
+}
+#mark4{
+    background-color: rgb(65, 101, 101);
+    height:25px;
+    width: 300px;
+    border-radius: 8px;
+    border-style:outset;
+}
+#mark5{
+    background: rgb(65, 101, 101);
+    color: rgb(153, 156, 43);
+    height:25px;
+    width: 300px;
+    border-radius: 8px;
+    border-style:outset;
+}
+input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+    border-radius: 50%;          
+    background: rgb(65, 101, 101); 
+    border: 2px solid rgb(65, 101, 101);
+    position: relative;           
+    vertical-align:baseline;
+    transition: all 0.3s ease;
+}
+
+input[type="radio"]:checked {
+    background: rgb(85, 54, 164);             
+    border-color: rgb(85, 54, 164);
+}
+
+input[type="radio"]:checked::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 7px;
+    height: 7px;
+    background: white;            
+    border-radius: 50%;
+}
+input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+    border-radius:0;          
+    background: rgb(65, 101, 101); 
+    border: 2px solid rgb(65, 101, 101);
+    position: relative;           
+    vertical-align:bottom;
+    transition: all 0.3s ease;
+}
+
+input[type="checkbox"]:checked {
+    background: rgb(85, 54, 164);              
+    border-color: rgb(85, 54, 164);
+}
+
+input[type="checkbox"]:checked::after {
+    content: "✓";
+    
+}
+#mark6{
+    background: rgb(65, 101, 101);
+    color:rgb(153, 156, 43);
+    height:25px;
+    width: 300px;
+    border-radius: 8px;
+    border-style:outset;
+}
+#mark7{
+    background: rgb(65, 101, 101);
+    color: rgb(153, 156, 43);;
+    height:25px;
+    width: 300px;
+    border-radius: 8px;
+    border-style:outset;
+}
+#mark8{
+    background-color: rgb(65, 101, 101);
+    height:25px;
+    width: 300px;
+    border-radius: 8px;
+    border-style:outset;
+}
+#mark9{
+    
+}
+input[type="file"]::file-selector-button {
+    background: rgb(65, 101, 101);        /* ← Change this color */
+    color: rgb(153, 156, 43);
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+#mark10{
+    height:100px;
+    width: 300px;
+    border-radius: 8px;
+    border-style: outset;
+    background-color: rgb(65, 101, 101);
+}
+#mark11{
+    height: 30px;
+    width: 100px;
+    background-color: rgb(65, 101, 101);
+}
+#mark12{
+    height: 30px;
+    width: 100px;
+    background-color: rgb(65, 101, 101);
+}
+::placeholder{
+    color: rgb(153, 156, 43);
+}
